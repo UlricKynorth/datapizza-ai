@@ -391,3 +391,10 @@ Submit documents, prompts and bugfixes via PR.
 ```
 
 Join them! Start with a [good first issue](https://github.com/UlricKynorth/datapizza-ai/issues?q=label%3A%22good+first+issue%22).
+
+
+## 🚧 Pre-release Notice
+This is v0.x, API will break without prior notice.
+Do not use in critical production.
+## 📄 License
+MIT
